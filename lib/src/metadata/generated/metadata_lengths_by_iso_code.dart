@@ -204,7 +204,7 @@ const metadataLenghtsByIsoCode = {
     general: [],
     mobile: [8],
     fixedLine: [7],
-    voip: [8],
+    voip: [],
   ),
   IsoCode.BY: PhoneMetadataLengths(
     general: [],

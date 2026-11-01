@@ -170,7 +170,7 @@ const metadataExamplesByIsoCode = {
   IsoCode.BW: PhoneMetadataExamples(
     fixedLine: r"2401234",
     mobile: r"71123456",
-    voip: r"79101234",
+    voip: r"",
   ),
   IsoCode.BY: PhoneMetadataExamples(
     fixedLine: r"152450911",
