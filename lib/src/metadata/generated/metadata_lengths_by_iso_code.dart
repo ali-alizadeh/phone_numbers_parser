@@ -150,7 +150,7 @@ const metadataLenghtsByIsoCode = {
     general: [],
     mobile: [10],
     fixedLine: [10],
-    voip: [8],
+    voip: [],
   ),
   IsoCode.BL: PhoneMetadataLengths(
     general: [],
@@ -552,7 +552,7 @@ const metadataLenghtsByIsoCode = {
     general: [],
     mobile: [7],
     fixedLine: [7],
-    voip: [7],
+    voip: [],
   ),
   IsoCode.HK: PhoneMetadataLengths(
     general: [],
@@ -1469,7 +1469,7 @@ const metadataLenghtsByIsoCode = {
   IsoCode.ZW: PhoneMetadataLengths(
     general: [],
     mobile: [9],
-    fixedLine: [7, 9],
+    fixedLine: [9],
     voip: [10],
   ),
 };

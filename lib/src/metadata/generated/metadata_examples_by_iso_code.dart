@@ -125,7 +125,7 @@ const metadataExamplesByIsoCode = {
   IsoCode.BJ: PhoneMetadataExamples(
     fixedLine: r"0120211234",
     mobile: r"0195123456",
-    voip: r"85751234",
+    voip: r"",
   ),
   IsoCode.BL: PhoneMetadataExamples(
     fixedLine: r"590271234",
@@ -460,7 +460,7 @@ const metadataExamplesByIsoCode = {
   IsoCode.GY: PhoneMetadataExamples(
     fixedLine: r"2201234",
     mobile: r"6091234",
-    voip: r"5151234",
+    voip: r"",
   ),
   IsoCode.HK: PhoneMetadataExamples(
     fixedLine: r"21234567",
@@ -1223,7 +1223,7 @@ const metadataExamplesByIsoCode = {
     voip: r"630123456",
   ),
   IsoCode.ZW: PhoneMetadataExamples(
-    fixedLine: r"1312345",
+    fixedLine: r"202012345",
     mobile: r"712345678",
     voip: r"8686123456",
   ),
